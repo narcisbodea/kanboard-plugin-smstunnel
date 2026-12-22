@@ -21,6 +21,8 @@ This plugin is not affiliated with, endorsed by, or sponsored by the Kanboard pr
 
 The plugin has no way to text many people at once. It only answers Kanboard's notifications, each one to the number that its owner saved.
 
+Only want a text to yourself for everything that happens on your boards, with nothing to install? Kanboard's own webhook setting does that: see the [Kanboard guide on smstunnel.io](https://smstunnel.io/integrations/kanboard/).
+
 ## Requirements
 
 - Kanboard 1.2.20 or later. The plugin was run from start to end on Kanboard 1.2.20, 1.2.30, 1.2.40 and 1.2.60.

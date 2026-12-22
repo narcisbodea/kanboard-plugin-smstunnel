@@ -1,0 +1,11 @@
+# The same line endings on every machine.
+* text=auto eol=lf
+*.png binary
+
+# Kept out of the release archive (git archive): a Kanboard server needs only the plugin itself.
+/.github        export-ignore
+/Test           export-ignore
+/docs           export-ignore
+/Makefile       export-ignore
+/.gitignore     export-ignore
+/.gitattributes export-ignore

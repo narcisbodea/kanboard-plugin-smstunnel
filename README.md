@@ -31,6 +31,20 @@ Only want a text to yourself for everything that happens on your boards, with no
 
 ## Install
 
+### From Kanboard's Plugin Directory
+
+SMSTunnel is listed in [Kanboard's plugin directory](https://kanboard.org/plugins.html). In Kanboard, as an administrator, open **Plugins** in the menu of your avatar, then **Plugin Directory**, and click **Install** next to SMSTunnel.
+
+Kanboard installs plugins from that page only when `PLUGIN_INSTALLER` is `true` in its `config.php` (with Kanboard's Docker image: the environment variable `PLUGIN_INSTALLER=true`). It is off by default, and the page then says that your Kanboard is not configured to install plugins from the user interface.
+
+The same from the command line, in Kanboard's folder:
+
+```
+./cli plugin:install https://github.com/narcisbodea/kanboard-plugin-smstunnel/releases/download/v1.0.0/SMSTunnel-1.0.0.zip
+```
+
+### By hand
+
 1. Download `SMSTunnel-<version>.zip` from the [latest release](https://github.com/narcisbodea/kanboard-plugin-smstunnel/releases/latest).
 2. Unzip it in the `plugins` folder of your Kanboard. You should now have `plugins/SMSTunnel/Plugin.php`.
 
